@@ -1,0 +1,15 @@
+{
+  "name": "vyn-syntax",
+  "displayName": "Vyn Syntax Highlighting",
+  "version": "1.0.1",
+  "publisher": "Nib-Interactive",
+  "engines": { "vscode": "^1.70.0" },
+  "contributes": {
+    "languages": [
+      { "id": "vyn", "aliases": ["Vyn", "vyn"], "extensions": [".vyn"], "configuration": "./language-configuration.json" }
+    ],
+    "grammars": [
+      { "language": "vyn", "scopeName": "source.vyn", "path": "./syntaxes/vyn.tmLanguage.json" }
+    ]
+  }
+}

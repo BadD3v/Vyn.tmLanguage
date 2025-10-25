@@ -1,0 +1,61 @@
+{
+  "name": "Vyn",
+  "scopeName": "source.vyn",
+  "fileTypes": ["vyn"],
+  "patterns": [
+    {
+      "name": "comment.line.number-sign.vyn",
+      "match": "#.*$"
+    },
+    {
+      "name": "string.quoted.double.vyn",
+      "match": "\"(?:[^\"\\\\]|\\\\.)*\""
+    },
+    {
+      "name": "string.quoted.single.vyn",
+      "match": "'(?:[^'\\\\]|\\\\.)*'"
+    },
+    {
+      "name": "constant.numeric.vyn",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    },
+    {
+      "name": "constant.language.vyn",
+      "match": "\\b(true|false|null)\\b"
+    },
+    {
+      "name": "keyword.control.vyn",
+      "match": "\\b(if|elif|else|for|while|break|continue|match|case|yield)\\b"
+    },
+    {
+      "name": "keyword.declaration.vyn",
+      "match": "\\b(func|var|const|struct|enum|class|import|from|as|pub)\\b"
+    },
+    {
+      "name": "storage.type.vyn",
+      "match": "\\b(int|float|bool|string|any|void|list|map)\\b"
+    },
+    {
+      "name": "keyword.operator.arithmetic.vyn",
+      "match": "\\+|\\-|\\*|/|\\+=|\\-=|\\*=|/="
+    },
+    {
+      "name": "keyword.operator.comparison.vyn",
+      "match": "==|!=|<=|>=|<|>"
+    },
+    {
+      "name": "keyword.operator.logical.vyn",
+      "match": "\\bnot\\b|\\band\\b|\\bor\\b"
+    },
+    {
+      "name": "entity.name.function.vyn",
+      "match": "\\b([A-Za-z_][A-Za-z0-9_]*)\\s*(?=\\()"
+    },
+    {
+      "name": "variable.other.vyn",
+      "match": "\\b[a-z_][A-Za-z0-9_]*\\b"
+    }
+  ],
+  "repository": {},
+  "uuid": "4f1c5f0b-6f85-4a79-84e9-f6f79b9a1c2e"
+}
